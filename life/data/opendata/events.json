@@ -2,26 +2,10 @@
  "id": "events",
  "title": "宝塚市のイベント情報",
  "note": "出典: 宝塚市オープンデータ（CC BY 4.0）を加工して作成。今後開催されるものを開催日順に表示しています。申込方法・詳細は各リンク先で確認を",
- "fetched": "2026-10-26",
+ "fetched": "2026-11-02",
  "sourcePage": "https://www.city.takarazuka.hyogo.jp/1060687/1060729/1014984/index.html",
  "type": "events",
  "items": [
-  {
-   "date": "2022-09-10",
-   "dateEnd": "2023-01-31",
-   "title": "3館おさんぽラリー 2022",
-   "place": "手塚治虫記念館、文化芸術センター、宝塚文化創造館",
-   "desc": "文化芸術センター庭園に隠れている手塚治虫のキャラクターを探したり、3つの施設をめぐりながらクイズに挑戦しよう。回答者にはもれなく記念品をプレゼント。さらに、抽選で素敵な景品が当たる",
-   "url": "https://www.city.takarazuka.hyogo.jp/1060683/1060708/1051316/1039279/1046488.html",
-   "target": [
-    "5"
-   ],
-   "category": [
-    "4"
-   ],
-   "application": false,
-   "deadline": ""
-  },
   {
    "date": "2023-08-27",
    "dateEnd": "2023-09-24",
@@ -154,22 +138,6 @@
    ],
    "application": false,
    "deadline": "2024-11-24"
-  },
-  {
-   "date": "2024-12-08",
-   "dateEnd": "",
-   "title": "【終了しました】令和6年度 宝塚歌劇市民貸切公演",
-   "place": "宝塚大劇場",
-   "desc": "公演内容宝塚大劇場 月組公演&nbsp;ミュージカル・クエスト『ゴールデン・リバティ』作・演出/大野 拓史&nbsp;Takarazuka Spectacular『PHOENIX ",
-   "url": "https://www.city.takarazuka.hyogo.jp/1060683/1060708/1051314/1056946.html",
-   "target": [
-    "5"
-   ],
-   "category": [
-    "4"
-   ],
-   "application": false,
-   "deadline": "2024-10-30"
   },
   {
    "date": "2024-12-21",
@@ -360,23 +328,6 @@
     "6"
    ],
    "category": [
-    "6"
-   ],
-   "application": false,
-   "deadline": ""
-  },
-  {
-   "date": "2025-03-09",
-   "dateEnd": "",
-   "title": "宝塚防災ラジオdeウォーク 2025",
-   "place": "受付場所:宝塚ゆめ広場有馬街道~川面自治会館~清荒神参道~巡礼道~清荒神自治会館~売布小学校(売布神社)~プラザこむ1~旧和田家住宅~宝塚市立中央公民館",
-   "desc": "10:00~12:30 宝塚防災ラジオdeウォーク13:00~15:00 宝塚市長、阪神北県民局長挨拶 防災トーク 矢守克也さん(京都大学防災研究所) 「希望の凧」制作、凧あげ&n",
-   "url": "https://www.city.takarazuka.hyogo.jp/1013056/1013224/1027363/1059074.html",
-   "target": [
-    "6"
-   ],
-   "category": [
-    "2",
     "6"
    ],
    "application": false,
@@ -1004,22 +955,6 @@
    ],
    "application": false,
    "deadline": ""
-  },
-  {
-   "date": "2025-08-02",
-   "dateEnd": "",
-   "title": "かんたん牛乳パックでホイッスルつくり&ホットケーキdeデコ防災食作ろう!",
-   "place": "市立中央公民館(レクルームD・調理室)",
-   "desc": "災害時に役立つホイッスルをエコ環境のため牛乳パックで作る工作と、災害時でも元気を出してもらうための工夫した防災食の紹介",
-   "url": "https://www.city.takarazuka.hyogo.jp/1013056/1013224/1027363/1060666.html",
-   "target": [
-    "5"
-   ],
-   "category": [
-    "2"
-   ],
-   "application": false,
-   "deadline": "2025-07-29"
   },
   {
    "date": "2025-08-06",
@@ -1661,23 +1596,6 @@
    "deadline": "2025-11-21"
   },
   {
-   "date": "2025-12-06",
-   "dateEnd": "",
-   "title": "誰しもが使いやすい避難所へ~障がい者の方と一緒に考える避難所バリアフリーデザイン",
-   "place": "宝塚市総合福祉センター 3階大ホール",
-   "desc": "防災講和+避難所運営HUGゲーム、防災展示",
-   "url": "https://www.city.takarazuka.hyogo.jp/1013056/1013224/1027363/1061470.html",
-   "target": [
-    "6"
-   ],
-   "category": [
-    "1",
-    "6"
-   ],
-   "application": false,
-   "deadline": "2025-11-20"
-  },
-  {
    "date": "2025-12-07",
    "dateEnd": "",
    "title": "たからづか市民環境フォーラム2025を開催します",
@@ -1900,23 +1818,6 @@
   {
    "date": "2026-01-25",
    "dateEnd": "",
-   "title": "〈申込終了〉宝塚歌劇 青少年向け2階席市民貸切公演",
-   "place": "宝塚大劇場",
-   "desc": "【宝塚大劇場 星組公演】≪主演≫暁 千星(あかつき ちせい)、詩 ちづる(うた ちづる)ビート・シアター『恋する天動説』-The Wand'rin' Stars-作・演出/大野 拓",
-   "url": "https://www.city.takarazuka.hyogo.jp/1060683/1060708/1051314/1047880.html",
-   "target": [
-    "5"
-   ],
-   "category": [
-    "2",
-    "4"
-   ],
-   "application": false,
-   "deadline": "2025-12-09"
-  },
-  {
-   "date": "2026-01-25",
-   "dateEnd": "",
    "title": "ガールスカウト 体験集会",
    "place": "中央公民館",
    "desc": "ゲームやクラフトを通じてガールスカウトの体験をします。",
@@ -1929,22 +1830,6 @@
    ],
    "application": false,
    "deadline": "2026-01-24"
-  },
-  {
-   "date": "2026-02-01",
-   "dateEnd": "2026-02-28",
-   "title": "宝塚市消防署 隊員 阪神淡路大震災未来へ繋ぐ展示",
-   "place": "(市立中央公民館)",
-   "desc": "・宝塚市消防署拝借 写真パネル(阪神淡路大震災)展示・防災併発のための資料配布+啓発有・市民からの質問~宝塚市消防署隊員アンケート掲示・宝塚市民からの2026一言年メッセージ掲示・",
-   "url": "https://www.city.takarazuka.hyogo.jp/1013056/1013224/1027363/1062433.html",
-   "target": [
-    "6"
-   ],
-   "category": [
-    "6"
-   ],
-   "application": false,
-   "deadline": ""
   },
   {
    "date": "2026-02-04",
@@ -2058,22 +1943,6 @@
    ],
    "application": false,
    "deadline": ""
-  },
-  {
-   "date": "2026-02-23",
-   "dateEnd": "",
-   "title": "子ども会~親子で楽しく学ぼう災~防災まちあるき2025in宝塚市",
-   "place": "203・204学習室",
-   "desc": "地域の大人や子どもたちが、防災・減災の視点で自分たちが住むまち・施設を見て歩き、新たな発見を通して、災害に強いまちやそこでの暮らし方を住民の立場で考えます。また、防災食の試食や明石",
-   "url": "https://www.city.takarazuka.hyogo.jp/1013056/1013224/1027363/1060669.html",
-   "target": [
-    "5"
-   ],
-   "category": [
-    "2"
-   ],
-   "application": false,
-   "deadline": "2026-02-16"
   },
   {
    "date": "2026-02-23",
@@ -3733,23 +3602,6 @@
    "deadline": ""
   },
   {
-   "date": "2026-09-12",
-   "dateEnd": "2026-10-25",
-   "title": "【展覧会】川村摩那「フラッグメント ーFragments of the Flag(s)ー」",
-   "place": "文化芸術センター 2階メインギャラリー",
-   "desc": "詩や散文など文学テキストの断片を絵画的なイメージと重ね合わせて描く新進作家、川村摩那(かわむら・まな、1995年~)の個展です。",
-   "url": "https://www.city.takarazuka.hyogo.jp/event/1000041/1061700/1061828/1063901.html",
-   "target": [
-    "6"
-   ],
-   "category": [
-    "2",
-    "4"
-   ],
-   "application": false,
-   "deadline": ""
-  },
-  {
    "date": "2026-09-14",
    "dateEnd": "2026-09-17",
    "title": "【9月7日(月曜日)まで募集中】新米ママ・パパのふれあいタイム(2回連続講座)【場所:西公民館】",
@@ -4026,7 +3878,7 @@
   {
    "date": "2026-10-03",
    "dateEnd": "",
-   "title": "第3回ECO講座「知っておきたい『地域猫』の話」を開催します",
+   "title": "第3回ECO講座「知っておきたい『地域猫』の話」を開催しました",
    "place": "宝塚市立中央公民館203・204学習室",
    "desc": "地域猫とともに暮らすまちづくりを考える講演会を開催します。",
    "url": "https://www.city.takarazuka.hyogo.jp/event/1000043/1061701/1061817/1063851.html",
@@ -4106,22 +3958,6 @@
   },
   {
    "date": "2026-10-08",
-   "dateEnd": "2026-10-30",
-   "title": "宝塚市展 作品募集",
-   "place": "",
-   "desc": "一般公募の作品展です。7部門に分かれて作品を募集します。部門:洋画、彫刻・立体造形、写真、デザイン、書、工芸、日本画&nbsp;申込方法:(1)宝塚市文化財団ホームページ(2)出品",
-   "url": "https://www.city.takarazuka.hyogo.jp/1060683/1060709/1061598/1018505/1063883.html",
-   "target": [
-    "5"
-   ],
-   "category": [
-    "4"
-   ],
-   "application": false,
-   "deadline": "2026-10-30"
-  },
-  {
-   "date": "2026-10-08",
    "dateEnd": "2026-11-05",
    "title": "介護予防サポーター養成講座「60歳からの暮らしと健康」",
    "place": "1A・1B学習交流室",
@@ -4135,39 +3971,6 @@
    ],
    "application": false,
    "deadline": "2026-10-07"
-  },
-  {
-   "date": "2026-10-08",
-   "dateEnd": "",
-   "title": "「薬と健康の週間」講演会を開催します",
-   "place": "宝塚市立西公民館",
-   "desc": "(1)講演会(午後2時から午後3時まで) &nbsp; 演題:知っておきたい 薬のこと &nbsp; 場所:ホール(2)お薬相談会(午後3時30分から午後4時まで) &nbsp; ",
-   "url": "https://www.city.takarazuka.hyogo.jp/event/1000038/1061698/1061931/1043177.html",
-   "target": [
-    "6"
-   ],
-   "category": [
-    "1"
-   ],
-   "application": false,
-   "deadline": ""
-  },
-  {
-   "date": "2026-10-10",
-   "dateEnd": "2026-10-18",
-   "title": "宝塚景色×芝ヨガ@武庫川右岸河川敷",
-   "place": "武庫川河川敷右岸広場 宝塚歌劇場対岸",
-   "desc": "朝日が昇る早朝の美しい宝塚の景色心地よい気温と芝の香りの中、ヨガで体を動かし清々しい1日を体験しましょう申し込みは不要です",
-   "url": "https://www.city.takarazuka.hyogo.jp/1060685/1060715/1061674/1056208/1063536.html",
-   "target": [
-    "6"
-   ],
-   "category": [
-    "1",
-    "6"
-   ],
-   "application": false,
-   "deadline": ""
   },
   {
    "date": "2026-10-10",
@@ -4217,26 +4020,6 @@
    ],
    "application": false,
    "deadline": "2026-09-15"
-  },
-  {
-   "date": "2026-10-11",
-   "dateEnd": "2026-10-24",
-   "title": "宝塚自然の家イベント(10月)",
-   "place": "宝塚市立宝塚自然の家",
-   "desc": "【10月11日】にしたに先生!弓矢で的あて&にしたにカレー(雨天中止)にしたに先生と竹で作った弓矢で的当てして遊びましょう!お昼はにしたにカレーをみんなで食べます。【10月17・2",
-   "url": "https://www.city.takarazuka.hyogo.jp/event/1000043/1061701/1061817/1064270.html",
-   "target": [
-    "1",
-    "2",
-    "3",
-    "5"
-   ],
-   "category": [
-    "2",
-    "4"
-   ],
-   "application": false,
-   "deadline": ""
   },
   {
    "date": "2026-10-11",
@@ -4305,39 +4088,6 @@
    ],
    "category": [
     "2"
-   ],
-   "application": false,
-   "deadline": ""
-  },
-  {
-   "date": "2026-10-14",
-   "dateEnd": "2026-10-28",
-   "title": "産休・育休ママのためのイベント「仕事と育児と私の両立」",
-   "place": "",
-   "desc": "産休・育休中の不安を減らし、“自分にあったこれからの一歩”を見つけましょう。(1)講演&シェア「私らしく働き続けるために」(2)交流会&情報「産休・育休ママの交流カフェ」(3)お話",
-   "url": "https://www.city.takarazuka.hyogo.jp/1060681/1061587/1030351/1030353/1064104.html",
-   "target": [
-    "5"
-   ],
-   "category": [
-    "6"
-   ],
-   "application": false,
-   "deadline": ""
-  },
-  {
-   "date": "2026-10-15",
-   "dateEnd": "2026-10-30",
-   "title": "フィギュアスケーター・三浦璃来さんの大会着用衣装・スケートシューズを展示",
-   "place": "本庁舎2階 市民ホール",
-   "desc": "主な展示品 衣装 1 点 (2019 年~2020 年 フリープログラム「FIX YOU」で着用) スケートシューズ 1点 サイン 1点 ほか※展示内容は変更する可能性があります",
-   "url": "https://www.city.takarazuka.hyogo.jp/event/1000043/1061701/1061817/1064317.html",
-   "target": [
-    "6"
-   ],
-   "category": [
-    "10",
-    "6"
    ],
    "application": false,
    "deadline": ""
@@ -4521,38 +4271,6 @@
   },
   {
    "date": "2026-10-24",
-   "dateEnd": "",
-   "title": "水フェルトで小物入れづくり",
-   "place": "",
-   "desc": "",
-   "url": "https://www.takarazuka-kominkan.jp/higashi/event/27639/",
-   "target": [
-    "3"
-   ],
-   "category": [
-    "4"
-   ],
-   "application": false,
-   "deadline": ""
-  },
-  {
-   "date": "2026-10-24",
-   "dateEnd": "",
-   "title": "宵まちコンサート第50回記念 ミュージックベル",
-   "place": "",
-   "desc": "",
-   "url": "https://www.takarazuka-kominkan.jp/",
-   "target": [
-    "3"
-   ],
-   "category": [
-    "4"
-   ],
-   "application": false,
-   "deadline": ""
-  },
-  {
-   "date": "2026-10-24",
    "dateEnd": "2026-10-25",
    "title": "ハロウィンフェス2026",
    "place": "アピアさかせがわ(1・2・3・きた)",
@@ -4615,40 +4333,6 @@
    ],
    "application": false,
    "deadline": "2026-10-24"
-  },
-  {
-   "date": "2026-10-25",
-   "dateEnd": "",
-   "title": "たからば ガーデニングセミナー「秋バラの管理方法」",
-   "place": "文化芸術センター ガーデンハウス(メインガーデン内)",
-   "desc": "&nbsp;10月のテーマ「バラを始めるなら今! 秋バラの管理方法」バラを始めるなら今がおススメ。品種に合わせた管理方法などをお話しします。お気軽にご質問もどうぞ。セミナー終了後(",
-   "url": "https://www.city.takarazuka.hyogo.jp/event/1000041/1061700/1061829/1062725.html",
-   "target": [
-    "6"
-   ],
-   "category": [
-    "4",
-    "6"
-   ],
-   "application": false,
-   "deadline": ""
-  },
-  {
-   "date": "2026-10-26",
-   "dateEnd": "",
-   "title": "10月の手話による読み聞かせ「手話で楽しむ絵本の世界」を開催します。",
-   "place": "宝塚市立中央図書館 2階 集会室 住所 :宝塚市清荒神1-2-18 でんわ :0797-84-6121 ファクス:0797-81-0598",
-   "desc": "「手話で楽しむ絵本の世界」子どもたちだけでなく、大人のろう者の皆さんにも、本に触れ本のおもしろさを皆さんとご一緒に感じる、楽しい時間にしたいと思っています。手話に興味のある方、手話",
-   "url": "https://www.city.takarazuka.hyogo.jp/1060682/1060705/1021420/1028252.html",
-   "target": [
-    "6",
-    "5"
-   ],
-   "category": [
-    "6"
-   ],
-   "application": false,
-   "deadline": ""
   },
   {
    "date": "2026-10-29",
@@ -4733,38 +4417,6 @@
   {
    "date": "2026-10-31",
    "dateEnd": "",
-   "title": "ハロウィン防災イベント",
-   "place": "末広中央公園",
-   "desc": "以下はいずれも予定です&nbsp; 親子でハロウィン ポケカ釣りなど ハロウィンの仮装をしてきてね! 黄昏マーケット 犬用ジャーキー、キッチンカー 災害救助犬&警察犬参加型デモンス",
-   "url": "https://www.city.takarazuka.hyogo.jp/event/1000039/1061699/1061796/1064136.html",
-   "target": [
-    "6"
-   ],
-   "category": [
-    "2"
-   ],
-   "application": false,
-   "deadline": ""
-  },
-  {
-   "date": "2026-10-31",
-   "dateEnd": "",
-   "title": "さらら仁川公益施設「珈琲教室~自宅で味わえる本格の一杯~」",
-   "place": "さらら仁川公益施設 3階クッキングルーム",
-   "desc": "",
-   "url": "https://www.city.takarazuka.hyogo.jp/event/1000043/1061701/1061817/1064065.html",
-   "target": [
-    "5"
-   ],
-   "category": [
-    "6"
-   ],
-   "application": false,
-   "deadline": ""
-  },
-  {
-   "date": "2026-10-31",
-   "dateEnd": "",
    "title": "古民家であそぼ!~絵本の読み聞かせと伝承あそび~",
    "place": "市立歴史民俗資料館 旧和田家住宅[宝塚市立歴史民俗資料館 旧和田家住宅]",
    "desc": "旧和田家住宅は約300年前の江戸時代中頃に建てられた、宝塚市内で現存する最も古い邸宅の一つです。古民家ならではの趣ある空間で、図書館司書による絵本の読み聞かせや、昔から伝わるあそび",
@@ -4780,38 +4432,6 @@
    "deadline": "2026-10-30"
   },
   {
-   "date": "2026-10-31",
-   "dateEnd": "",
-   "title": "ESCジャズライブ",
-   "place": "西公民館 ホール",
-   "desc": "ビックバンド+ボーカルのゴージャスなサウンドをお楽しみください。申込不要",
-   "url": "https://www.city.takarazuka.hyogo.jp/event/1000041/1061700/1061829/1063972.html",
-   "target": [
-    "6"
-   ],
-   "category": [
-    "4"
-   ],
-   "application": false,
-   "deadline": ""
-  },
-  {
-   "date": "2026-10-31",
-   "dateEnd": "",
-   "title": "第11回 さろんdeたまゆら",
-   "place": "",
-   "desc": "第11回さろんdeたまゆらと題した朗読の会です。生きとし生けるもの永遠の大きなテーマを読み手聞き手が朗読を通し、一緒に考えていけたらと思います。",
-   "url": "https://www.city.takarazuka.hyogo.jp/event/1000041/1061700/1061829/1063419.html",
-   "target": [
-    "6"
-   ],
-   "category": [
-    "4"
-   ],
-   "application": false,
-   "deadline": ""
-  },
-  {
    "date": "2026-11-01",
    "dateEnd": "",
    "title": "第28回宝塚ダンスカーニバル",
@@ -4823,23 +4443,6 @@
    ],
    "category": [
     "6"
-   ],
-   "application": false,
-   "deadline": ""
-  },
-  {
-   "date": "2026-11-01",
-   "dateEnd": "",
-   "title": "かえっこバザール in 宝塚ぼうさい劇場",
-   "place": "花のみち・さくら橋公園",
-   "desc": "遊ばなくなったおもちゃをカエルポイントに換えて、別のおもちゃと交換しよう!同日、文化創造館と花のみち・さくら橋公園では「宝塚ぼうさい劇場2026」も開催しています。",
-   "url": "https://www.city.takarazuka.hyogo.jp/event/1000039/1061699/1061795/1064246.html",
-   "target": [
-    "6"
-   ],
-   "category": [
-    "2",
-    "4"
    ],
    "application": false,
    "deadline": ""
@@ -4886,22 +4489,6 @@
    "url": "https://www.city.takarazuka.hyogo.jp/event/1000038/1061698/1061930/1064274.html",
    "target": [
     "6"
-   ],
-   "category": [
-    "1"
-   ],
-   "application": false,
-   "deadline": ""
-  },
-  {
-   "date": "2026-11-02",
-   "dateEnd": "",
-   "title": "公民館先生に学ぼう!からだ(心)ほぐし",
-   "place": "",
-   "desc": "",
-   "url": "https://www.takarazuka-kominkan.jp/nishi/event/27858/",
-   "target": [
-    "3"
    ],
    "category": [
     "1"
@@ -5042,22 +4629,6 @@
   },
   {
    "date": "2026-11-05",
-   "dateEnd": "2026-11-06",
-   "title": "ピピアめふ公益施設「甘酒のお料理レッスン&発酵ランチ付き」",
-   "place": "ピピアめふ公益施設 4階キッチンスタジオ",
-   "desc": "",
-   "url": "https://www.city.takarazuka.hyogo.jp/event/1000043/1061701/1061817/1064069.html",
-   "target": [
-    "5"
-   ],
-   "category": [
-    "6"
-   ],
-   "application": false,
-   "deadline": ""
-  },
-  {
-   "date": "2026-11-05",
    "dateEnd": "2027-01-18",
    "title": "介護職員初任者研修受講生募集",
    "place": "一般財団法人 宝塚市保健福祉サービス公社(宝塚市小浜4-5-6)",
@@ -5106,6 +4677,22 @@
    "deadline": "2026-10-30"
   },
   {
+   "date": "2026-11-06",
+   "dateEnd": "",
+   "title": "ダリアを使ったミニブーケ作りワークショップ",
+   "place": "文化芸術センター アトリエ",
+   "desc": "宝塚市花のダリアと、文化芸術センター庭園の植物を使ってミニブーケを作ります。作ったブーケは、11月7日(土曜日)にフラワーボムとして来場者にプレゼントされます(1つは持ち帰り可能)",
+   "url": "https://www.city.takarazuka.hyogo.jp/event/1000041/1061700/1061830/1064237.html",
+   "target": [
+    "5"
+   ],
+   "category": [
+    "4"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
    "date": "2026-11-07",
    "dateEnd": "",
    "title": "たからづか・ピース・ウォーク",
@@ -5120,7 +4707,7 @@
     "6"
    ],
    "application": false,
-   "deadline": "2026-10-30"
+   "deadline": "2026-11-01"
   },
   {
    "date": "2026-11-07",
@@ -5369,6 +4956,22 @@
   {
    "date": "2026-11-11",
    "dateEnd": "2026-11-18",
+   "title": "11月1日から12月1日までは「犯罪被害者月間」です",
+   "place": "中央公民館1階ホワイエ",
+   "desc": "",
+   "url": "https://www.city.takarazuka.hyogo.jp/1060686/1060717/1061620/1022495.html",
+   "target": [
+    "5"
+   ],
+   "category": [
+    "6"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
+   "date": "2026-11-11",
+   "dateEnd": "2026-11-18",
    "title": "新米ママ・パパのふれあいタイム(2回連続講座)【場所:くらんど人権文化センター】",
    "place": "【開催場所】くらんど人権文化センター【申し込み・問合わせ】地域子育て支援センターすこやか(わかくさ保育所内)(電話:0797-73-1133)[地域に発信する子ども家庭支援センターのプログラム【11月以降の講座案内】]",
    "desc": "親子ふれあい遊び、フリートークなどを通しての仲間作り。助産師・調理員からのアドバイス、簡単なおもちゃ作り・離乳食の試食もあります。",
@@ -5431,20 +5034,37 @@
    "deadline": ""
   },
   {
-   "date": "2026-11-14",
-   "dateEnd": "",
-   "title": "干支を絵手紙に",
-   "place": "",
-   "desc": "",
-   "url": "https://www.takarazuka-kominkan.jp/",
+   "date": "2026-11-13",
+   "dateEnd": "2026-11-15",
+   "title": "西谷個展 とあるガソリンスタンド店員 はしもと たいき",
+   "place": "宝塚市立地域利用施設西谷会館 展示ギャラリー",
+   "desc": "「西谷に住んで3年、描き始めて3年」西谷在住の芸術家、「はしもと たいき」の初個展",
+   "url": "https://www.city.takarazuka.hyogo.jp/event/1000041/1061700/1061830/1063199.html",
    "target": [
-    "3"
+    "6"
    ],
    "category": [
     "4"
    ],
    "application": false,
    "deadline": ""
+  },
+  {
+   "date": "2026-11-14",
+   "dateEnd": "2026-11-15",
+   "title": "おみせやさんごっこ はたらくってなに?",
+   "place": "",
+   "desc": "",
+   "url": "https://forms.gle/wPvWMLc7dH1bWKdU8",
+   "target": [
+    "5"
+   ],
+   "category": [
+    "2",
+    "6"
+   ],
+   "application": false,
+   "deadline": "2026-11-15"
   },
   {
    "date": "2026-11-14",
@@ -5545,6 +5165,39 @@
    "deadline": ""
   },
   {
+   "date": "2026-11-18",
+   "dateEnd": "",
+   "title": "パン教室 シナモンロール編",
+   "place": "",
+   "desc": "",
+   "url": "https://www.takarazuka-kominkan.jp/nishi/event/28062/",
+   "target": [
+    "3"
+   ],
+   "category": [
+    "4",
+    "6"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
+   "date": "2026-11-20",
+   "dateEnd": "2026-11-26",
+   "title": "第27回宝塚映画祭",
+   "place": "シネ・ピピア",
+   "desc": "かつて宝塚が「映画の都」だった時代の記憶を次の世代へと伝えるため、「宝塚映画製作所」で撮影された作品や阪神間で撮影された作品などを上映します。※詳しくは、宝塚映画祭公式HPをご覧く",
+   "url": "https://www.city.takarazuka.hyogo.jp/event/1000041/1061700/1061830/1064427.html",
+   "target": [
+    "6"
+   ],
+   "category": [
+    "4"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
    "date": "2026-11-20",
    "dateEnd": "2026-12-04",
    "title": "歯科保健相談",
@@ -5592,6 +5245,43 @@
    ],
    "application": false,
    "deadline": "2026-10-31"
+  },
+  {
+   "date": "2026-11-21",
+   "dateEnd": "",
+   "title": "聖心の丘であそぼう! 親子でお茶体験をしよう",
+   "place": "小林聖心女子学院小学校",
+   "desc": "小林聖心女子学院小学校の歴史ある茶室で茶道体験をする。",
+   "url": "https://www.city.takarazuka.hyogo.jp/event/1000039/1061699/1061795/1064181.html",
+   "target": [
+    "5"
+   ],
+   "category": [
+    "2",
+    "6"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
+   "date": "2026-11-21",
+   "dateEnd": "",
+   "title": "宝塚自然の家イベント(11月)",
+   "place": "宝塚市立宝塚自然の家",
+   "desc": "秋の自然体験~湿原とクラフト~秋深まる自然の中で、植物や湿原の魅力を見つける1日を過ごしませんか。落ち葉のステンドグラスのクラフト作りや湿原の解説をします。お昼は味噌汁とごはんをみ",
+   "url": "https://www.city.takarazuka.hyogo.jp/event/1000043/1061701/1061818/1064734.html",
+   "target": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "category": [
+    "2",
+    "4"
+   ],
+   "application": false,
+   "deadline": ""
   },
   {
    "date": "2026-11-21",
@@ -5758,9 +5448,9 @@
   {
    "date": "2026-11-22",
    "dateEnd": "",
-   "title": "おなかペコペコ・ごはんフェス",
+   "title": "おなかペコペコ ごはんフェス",
    "place": "文化芸術センター",
-   "desc": "西谷で生産されたお米や野菜など、宝塚の農作物を活用した「ごはんフェス」を開催します。おにぎりや新鮮な卵、スープなど、「食」のおいしさを感じてください。キッチンカーもやってきます!ワ",
+   "desc": "西谷で採れた新米や野菜など、宝塚の農作物を活用した「ごはんフェス」を開催します。おにぎりやスープ、おみそ汁、総菜など、「食」のおいしさを感じてください。新鮮野菜の販売もあります!ワ",
    "url": "https://www.city.takarazuka.hyogo.jp/event/1000041/1061700/1061830/1064233.html",
    "target": [
     "6"
@@ -5828,15 +5518,16 @@
   {
    "date": "2026-11-23",
    "dateEnd": "",
-   "title": "コーヒーインストラクター直伝!コーヒー講座とワークショップ",
-   "place": "",
-   "desc": "",
-   "url": "https://www.takarazuka-kominkan.jp/nishi/event/27801/",
+   "title": "11月の手話による読み聞かせ「手話で楽しむ絵本の世界」を開催します。",
+   "place": "宝塚市立中央図書館 2階 集会室 住所 :宝塚市清荒神1-2-18 でんわ :0797-84-6121 ファクス:0797-81-0598",
+   "desc": "「手話で楽しむ絵本の世界」子どもたちだけでなく、大人のろう者の皆さんにも、本に触れ本のおもしろさを皆さんとご一緒に感じる、楽しい時間にしたいと思っています。手話に興味のある方、手話",
+   "url": "https://www.city.takarazuka.hyogo.jp/1060682/1060705/1021420/1028252.html",
    "target": [
-    "3"
+    "6",
+    "5"
    ],
    "category": [
-    "4"
+    "6"
    ],
    "application": false,
    "deadline": ""
@@ -5853,6 +5544,22 @@
    ],
    "category": [
     "4"
+   ],
+   "application": false,
+   "deadline": "2026-11-24"
+  },
+  {
+   "date": "2026-11-25",
+   "dateEnd": "",
+   "title": "空き家対策セミナー&相談会",
+   "place": "中央公民館 1階ホール[中央公民館]",
+   "desc": "第1部 空き家対策セミナー(先着50名) 14:00~16:00「遺品整理と生前整理」 講師:遺品整理士 福入 誠二「放っておけない空き家と相続の話」 講師:司法書士 鈴木 研一「",
+   "url": "https://www.city.takarazuka.hyogo.jp/1060678/1060691/1028025/1049852.html",
+   "target": [
+    "6"
+   ],
+   "category": [
+    "6"
    ],
    "application": false,
    "deadline": "2026-11-24"
@@ -5938,6 +5645,90 @@
    "deadline": ""
   },
   {
+   "date": "2026-11-27",
+   "dateEnd": "",
+   "title": "東洋食品工業短期大学 第21回定例講演会",
+   "place": "東洋食品工業短期大学",
+   "desc": "第1部講演 講演者 流通科学大学 経済学部 経済学科 准教授 村上 友章さん 演題 缶詰技術者の矜持、外交を動かす‐東洋罐詰専修学校の誕生と高碕達之助第2部講演 講演者 東洋食品工",
+   "url": "https://www.city.takarazuka.hyogo.jp/event/1000041/1061700/1061830/1064171.html",
+   "target": [
+    "6"
+   ],
+   "category": [
+    "4",
+    "6"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
+   "date": "2026-11-28",
+   "dateEnd": "",
+   "title": "レターアート石鹸を作ろう!",
+   "place": "",
+   "desc": "",
+   "url": "https://www.takarazuka-kominkan.jp/chuo/event/28076/",
+   "target": [
+    "3"
+   ],
+   "category": [
+    "4",
+    "6"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
+   "date": "2026-11-28",
+   "dateEnd": "",
+   "title": "宵まちコンサート",
+   "place": "",
+   "desc": "",
+   "url": "https://www.takarazuka-kominkan.jp/",
+   "target": [
+    "3"
+   ],
+   "category": [
+    "4",
+    "6"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
+   "date": "2026-11-28",
+   "dateEnd": "",
+   "title": "ひとはく研究員と歩く、宝塚の今昔",
+   "place": "",
+   "desc": "",
+   "url": "https://www.takarazuka-kominkan.jp/higashi/event/27708/",
+   "target": [
+    "3"
+   ],
+   "category": [
+    "4",
+    "6"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
+   "date": "2026-11-28",
+   "dateEnd": "",
+   "title": "第28回下期マンション管理セミナーを開催します(11月28日)",
+   "place": "市立西公民館 3階セミナー室(阪急 小林駅 徒歩3分)[西公民館]",
+   "desc": "マンション管理のポイント ~近時の事例と法改正を踏まえて~",
+   "url": "https://www.city.takarazuka.hyogo.jp/1060678/1060691/1028032/1056690.html",
+   "target": [
+    "5"
+   ],
+   "category": [
+    "6"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
    "date": "2026-11-28",
    "dateEnd": "",
    "title": "市民企画支援事業(エコクッキング机上講習、再生可能エネルギーの講演会、朗読)",
@@ -6000,6 +5791,22 @@
    ],
    "category": [
     "6"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
+   "date": "2026-11-28",
+   "dateEnd": "",
+   "title": "「OSORAmarket 秋のフルーツうんどうかい!かいさいしまーす!」が開催されます",
+   "place": "末広中央公園",
+   "desc": "福祉事業所と一般企業が、キッチンカーやテントブースで物品等の販売を行います。",
+   "url": "https://www.city.takarazuka.hyogo.jp/event/1000041/1061700/1061830/1064134.html",
+   "target": [
+    "6"
+   ],
+   "category": [
+    "4"
    ],
    "application": false,
    "deadline": ""
@@ -6134,6 +5941,22 @@
    "deadline": ""
   },
   {
+   "date": "2026-11-30",
+   "dateEnd": "2026-12-09",
+   "title": "消費者力パワーアップ講座",
+   "place": "ピピアめふ1 5階会議室宝塚市売布2丁目5番1号 阪急宝塚線「売布神社駅」下車 南に徒歩1分",
+   "desc": "消費者力パワーアップ講座を開催します。3回連続講座となりますが、1講座から受講可能です。&nbsp;11月30日(月曜日)第1回「暮らしのレスキュートラブル ~弁護士から学ぶ事例と",
+   "url": "https://www.city.takarazuka.hyogo.jp/event/1000043/1061701/1061818/1064379.html",
+   "target": [
+    "5"
+   ],
+   "category": [
+    "6"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
    "date": "2026-12-01",
    "dateEnd": "2027-01-19",
    "title": "さらら仁川公益施設「似顔絵教室」",
@@ -6166,6 +5989,22 @@
    "deadline": ""
   },
   {
+   "date": "2026-12-02",
+   "dateEnd": "",
+   "title": "谷口たかひさ お話会 「気候変動と自己肯定感」",
+   "place": "まいたに人権文化センター(兵庫県宝塚市今里町5-1)",
+   "desc": "今の教育や暮らしを振り返り、自己肯定感を高める",
+   "url": "https://www.city.takarazuka.hyogo.jp/event/1000043/1061701/1061819/1064646.html",
+   "target": [
+    "6"
+   ],
+   "category": [
+    "6"
+   ],
+   "application": false,
+   "deadline": "2026-12-02"
+  },
+  {
    "date": "2026-12-03",
    "dateEnd": "2026-12-23",
    "title": "親子ふれあい講座~イヤイヤ期をうまくのりこえよう~(4回連続講座)【場所:フレミラ宝塚】",
@@ -6183,6 +6022,22 @@
   },
   {
    "date": "2026-12-04",
+   "dateEnd": "2026-12-11",
+   "title": "無料スマートフォン体験講習会を開催します",
+   "place": "西公民館3階301学習室(小林2丁目7番30号)",
+   "desc": "スマートフォンの基本的な使い方を基礎から体験できる講習会です。「スマートフォンを使ったことがない...」「インターネットもよくわからない...」「自分にとって必要なのかしら?」と思",
+   "url": "https://www.city.takarazuka.hyogo.jp/event/1000043/1061701/1061819/1060849.html",
+   "target": [
+    "5"
+   ],
+   "category": [
+    "1"
+   ],
+   "application": false,
+   "deadline": "2026-11-13"
+  },
+  {
+   "date": "2026-12-04",
    "dateEnd": "",
    "title": "いにしえのひびきにのせて チェンバロコンサート",
    "place": "",
@@ -6193,6 +6048,23 @@
    ],
    "category": [
     "4"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
+   "date": "2026-12-05",
+   "dateEnd": "",
+   "title": "消しゴムはんこでオリジナルスタンプづくり",
+   "place": "",
+   "desc": "",
+   "url": "https://www.takarazuka-kominkan.jp/chuo/event/27295/",
+   "target": [
+    "3"
+   ],
+   "category": [
+    "4",
+    "6"
    ],
    "application": false,
    "deadline": ""
@@ -6295,6 +6167,22 @@
    "deadline": ""
   },
   {
+   "date": "2026-12-07",
+   "dateEnd": "2026-12-09",
+   "title": "確定申告スマホ講習会",
+   "place": "宝塚市立中央公民館 203,204学習室",
+   "desc": "スマートフォンを使った確定申告(e-Tax)の方法について、解説します。本講習会は年金収入または給与収入の方向けの講座になります。※営業・不動産・土地・建物・株式等の譲渡所得、山林",
+   "url": "https://www.city.takarazuka.hyogo.jp/event/1000043/1061701/1061819/1064306.html",
+   "target": [
+    "5"
+   ],
+   "category": [
+    "6"
+   ],
+   "application": false,
+   "deadline": "2026-11-30"
+  },
+  {
    "date": "2026-12-08",
    "dateEnd": "",
    "title": "ピピアめふ公益施設「おうちパーティの主役!手作りパエリアを作ろう!」",
@@ -6305,6 +6193,57 @@
     "5"
    ],
    "category": [
+    "6"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
+   "date": "2026-12-10",
+   "dateEnd": "",
+   "title": "中国茶の魅力",
+   "place": "",
+   "desc": "",
+   "url": "https://www.takarazuka-kominkan.jp/chuo/event/27845/",
+   "target": [
+    "3"
+   ],
+   "category": [
+    "4",
+    "6"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
+   "date": "2026-12-10",
+   "dateEnd": "2026-12-18",
+   "title": "第35回宝塚芸術展",
+   "place": "文化芸術センター メインギャラリー",
+   "desc": "宝塚市文化連盟を構成する6つの協会(美術協会、写真協会、デザイン協会、書道協会、工芸協会、日本画協会)に所属するアーティストによる作品展です。洋画や立体作品、写真、書、日本画、工芸",
+   "url": "https://www.city.takarazuka.hyogo.jp/event/1000041/1061700/1061831/1061091.html",
+   "target": [
+    "6"
+   ],
+   "category": [
+    "2",
+    "4"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
+   "date": "2026-12-11",
+   "dateEnd": "",
+   "title": "名馬が駆け、名勝負に湧く 阪神競馬場とその歴史",
+   "place": "",
+   "desc": "",
+   "url": "https://www.takarazuka-kominkan.jp/",
+   "target": [
+    "3"
+   ],
+   "category": [
+    "4",
     "6"
    ],
    "application": false,
@@ -6322,6 +6261,22 @@
    ],
    "category": [
     "2"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
+   "date": "2026-12-12",
+   "dateEnd": "",
+   "title": "はじめての方も大歓迎! 市民活動のための生成AI活用講座",
+   "place": "",
+   "desc": "講座内容 時間 14時~15時30分 プログラム ・AIの基礎知識 ・AIで画像生成 ・AIでプランニング 交流会内容 時間 15時30分~16時 プログラム 今後、まちづくり協議",
+   "url": "https://www.city.takarazuka.hyogo.jp/event/1000043/1061701/1061819/1064687.html",
+   "target": [
+    "6"
+   ],
+   "category": [
+    "6"
    ],
    "application": false,
    "deadline": ""
@@ -6365,6 +6320,24 @@
    "place": "文化芸術センター",
    "desc": "たからば朝市 ーTAKARABA TABLEー宝塚で育まれた新鮮な野菜と、毎日の食卓に欠かせないパン。西谷の農家や文化芸術センター周辺のベーカリーを中心に、宝塚の食の魅力を楽しめる",
    "url": "https://www.city.takarazuka.hyogo.jp/event/1000043/1061701/1061819/1045138.html",
+   "target": [
+    "6"
+   ],
+   "category": [
+    "2",
+    "4",
+    "6"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
+   "date": "2026-12-13",
+   "dateEnd": "",
+   "title": "たからばクリスマスマーケット",
+   "place": "文化芸術センター キューブホール、ホワイエ",
+   "desc": "思わずクリスマスに欲しくなるような雑貨やアクセサリー、スイーツなど、約20店舗が集まるマルシェです。出店者 おちゃのこすいすい オヤツのソノ プリジェリ工房 元町レトロジュエラー ",
+   "url": "https://www.city.takarazuka.hyogo.jp/event/1000043/1061701/1061819/1063522.html",
    "target": [
     "6"
    ],
@@ -6452,6 +6425,23 @@
    ],
    "category": [
     "4"
+   ],
+   "application": false,
+   "deadline": ""
+  },
+  {
+   "date": "2026-12-19",
+   "dateEnd": "",
+   "title": "オトナの食育講座 お手軽においしいパーティーメニュー",
+   "place": "",
+   "desc": "",
+   "url": "https://form.run/@info-chuo-LVTONooISgLSy7fQNKuC",
+   "target": [
+    "3"
+   ],
+   "category": [
+    "1",
+    "6"
    ],
    "application": false,
    "deadline": ""
@@ -6599,7 +6589,23 @@
    ],
    "application": false,
    "deadline": "2026-12-14"
+  },
+  {
+   "date": "2027-01-16",
+   "dateEnd": "",
+   "title": "チラシデザインを考えるワークショップ",
+   "place": "文化芸術センター サブギャラリー",
+   "desc": "美術家であり、ダンサー、グラフィックデザイナーである升田学氏を講師に招き、チラシづくりやデザインについて学ぶワークショップ。",
+   "url": "https://www.city.takarazuka.hyogo.jp/event/1000041/1064408/1064409/1064240.html",
+   "target": [
+    "5"
+   ],
+   "category": [
+    "4"
+   ],
+   "application": false,
+   "deadline": ""
   }
  ],
- "changed": "2026-10-26"
+ "changed": "2026-11-02"
 }
