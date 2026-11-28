@@ -169,7 +169,7 @@
       cja: "物語", cen: "Story", ja: "手塚治虫記念館", en: "Osamu Tezuka Manga Museum",
       dja: "マンガの神様の聖地。直筆原稿、ライブラリー、アニメ制作体験。入口ではガラスの火の鳥が迎えてくれます。",
       den: "The shrine to the God of Manga: original art, a library, an animation workshop — and a glass phoenix at the door.",
-      mja: "花のみち東端・駅から徒歩約8分 / 大人700円（2026年時点）", men: "8 min walk from the station; adults ¥700 (as of 2026)"
+      mja: "花のみち東端・駅から徒歩約8分。2026年11月30日は通常休館、12月1日〜2027年3月4日は工事休館。3月5日再開予定。再開後の大人料金は900円。", men: "8 min walk from the station. Closed November 30, 2026 and for renovations December 1, 2026 through March 4, 2027. Reopening planned for March 5; adults ¥900 on reopening."
     },
     "onsen": {
       cja: "水", cen: "Waters", ja: "宝塚温泉", en: "Takarazuka Onsen",
